@@ -1,0 +1,43 @@
+{
+  "name": "cuber",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.9.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "pnpm typecheck && node --input-type=module -e \"import { build } from 'vite'; await build();\"",
+    "tauri": "tauri",
+    "test": "vitest run",
+    "test:db": "python -m unittest discover -s tests -p test_database.py"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "~2.13.0",
+    "@tauri-apps/plugin-sql": "~2.7.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "cubing": "0.66.1",
+    "lucide-react": "^1.89.0",
+    "radix-ui": "^1.8.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.4.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@tauri-apps/cli": "~2.13.0",
+    "@types/node": "^26.6.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

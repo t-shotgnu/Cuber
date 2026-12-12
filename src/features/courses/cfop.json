@@ -1,0 +1,983 @@
+{
+  "F2L": [
+    {
+      "key": "1",
+      "label": null,
+      "family": "Basic inserts",
+      "algorithms": [
+        "R U' R'"
+      ]
+    },
+    {
+      "key": "2",
+      "label": null,
+      "family": "Basic inserts",
+      "algorithms": [
+        "R U R'"
+      ]
+    },
+    {
+      "key": "3",
+      "label": null,
+      "family": "Basic inserts",
+      "algorithms": [
+        "F' U' F"
+      ]
+    },
+    {
+      "key": "4",
+      "label": null,
+      "family": "Basic inserts",
+      "algorithms": [
+        "F' U F"
+      ]
+    },
+    {
+      "key": "5",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "R U R' U2 R U' R'"
+      ]
+    },
+    {
+      "key": "6",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "R U2 R' U2 R U' R'"
+      ]
+    },
+    {
+      "key": "7",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "R U' R' U' R U R'"
+      ]
+    },
+    {
+      "key": "8",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "F' U2 F U' R U R'"
+      ]
+    },
+    {
+      "key": "9",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "R U' R' U R U R'"
+      ]
+    },
+    {
+      "key": "10",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "F' U F U2 R U R'"
+      ]
+    },
+    {
+      "key": "11",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "F' U' F U' F' U' F"
+      ]
+    },
+    {
+      "key": "12",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "F' U F U' F' U' F"
+      ]
+    },
+    {
+      "key": "13",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "R U2 R' U F' U' F"
+      ]
+    },
+    {
+      "key": "14",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "R U' R' U2 F' U' F"
+      ]
+    },
+    {
+      "key": "15",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "F' U' F U2 F' U F"
+      ]
+    },
+    {
+      "key": "16",
+      "label": null,
+      "family": "Top layer · white to the side",
+      "algorithms": [
+        "F' U2 F U2 F' U F"
+      ]
+    },
+    {
+      "key": "17",
+      "label": null,
+      "family": "Top layer · white up",
+      "algorithms": [
+        "F' U' F R U R'"
+      ]
+    },
+    {
+      "key": "18",
+      "label": null,
+      "family": "Top layer · white up",
+      "algorithms": [
+        "R U R' F' U' F"
+      ]
+    },
+    {
+      "key": "19",
+      "label": null,
+      "family": "Top layer · white up",
+      "algorithms": [
+        "R U2 R' U R U' R'"
+      ]
+    },
+    {
+      "key": "20",
+      "label": null,
+      "family": "Top layer · white up",
+      "algorithms": [
+        "R U2 R' U' R U R'"
+      ]
+    },
+    {
+      "key": "21",
+      "label": null,
+      "family": "Top layer · white up",
+      "algorithms": [
+        "F' U2 F U' F' U F"
+      ]
+    },
+    {
+      "key": "22",
+      "label": null,
+      "family": "Top layer · white up",
+      "algorithms": [
+        "F' U2 F U F' U' F"
+      ]
+    },
+    {
+      "key": "23",
+      "label": null,
+      "family": "Top layer · white up",
+      "algorithms": [
+        "R U R' F' U F R U R'"
+      ]
+    },
+    {
+      "key": "24",
+      "label": null,
+      "family": "Top layer · white up",
+      "algorithms": [
+        "R U R' F' U2 F R U R'"
+      ]
+    },
+    {
+      "key": "25",
+      "label": null,
+      "family": "Edge in the slot",
+      "algorithms": [
+        "F' U2 F R U R'"
+      ]
+    },
+    {
+      "key": "26",
+      "label": null,
+      "family": "Edge in the slot",
+      "algorithms": [
+        "F' U' F U R U' R'"
+      ]
+    },
+    {
+      "key": "27",
+      "label": null,
+      "family": "Edge in the slot",
+      "algorithms": [
+        "R U' R' U2 R U' R'"
+      ]
+    },
+    {
+      "key": "28",
+      "label": null,
+      "family": "Edge in the slot",
+      "algorithms": [
+        "R U2 R' U R U R'"
+      ]
+    },
+    {
+      "key": "29",
+      "label": null,
+      "family": "Edge in the slot",
+      "algorithms": [
+        "R U' R' U' F' U' F"
+      ]
+    },
+    {
+      "key": "30",
+      "label": null,
+      "family": "Edge in the slot",
+      "algorithms": [
+        "R U2 R' F' U2 F U' R U R'",
+        "(R U R' U') (R U R' U') (R U R')"
+      ]
+    },
+    {
+      "key": "31",
+      "label": null,
+      "family": "Corner in the slot",
+      "algorithms": [
+        "F' U F R U R'"
+      ]
+    },
+    {
+      "key": "32",
+      "label": null,
+      "family": "Corner in the slot",
+      "algorithms": [
+        "F' U2 F R U2 R'",
+        "(R U' R') U (R U' R')"
+      ]
+    },
+    {
+      "key": "33",
+      "label": null,
+      "family": "Corner in the slot",
+      "algorithms": [
+        "R U' R' F' U' F"
+      ]
+    },
+    {
+      "key": "34",
+      "label": null,
+      "family": "Corner in the slot",
+      "algorithms": [
+        "R U2 R' F' U2 F",
+        "(R U R' U') (F R' F' R)"
+      ]
+    },
+    {
+      "key": "35",
+      "label": null,
+      "family": "Corner in the slot",
+      "algorithms": [
+        "F' U F U R U' R'"
+      ]
+    },
+    {
+      "key": "36",
+      "label": null,
+      "family": "Corner in the slot",
+      "algorithms": [
+        "R U R' U' F' U' F"
+      ]
+    },
+    {
+      "key": "37",
+      "label": null,
+      "family": "Both pieces in the slot",
+      "algorithms": [
+        "F' U F R U' R' U2 R U R'",
+        "(r U' r' U2 r U r') (R U R')",
+        "F' L' U2 L F R U R'"
+      ]
+    },
+    {
+      "key": "38",
+      "label": null,
+      "family": "Both pieces in the slot",
+      "algorithms": [
+        "R U' R' F' U F U2 F' U' F",
+        "(R U) (F R U R' U' F') R'",
+        "R U' R' r U' r' U2 r U r'"
+      ]
+    },
+    {
+      "key": "39",
+      "label": null,
+      "family": "Both pieces in the slot",
+      "algorithms": [
+        "R U' R' U R U2 R' U R U' R'"
+      ]
+    },
+    {
+      "key": "40",
+      "label": null,
+      "family": "Both pieces in the slot",
+      "algorithms": [
+        "R U' R' U' R U R' U2 R U' R'"
+      ]
+    },
+    {
+      "key": "41",
+      "label": null,
+      "family": "Both pieces in the slot",
+      "algorithms": [
+        "F' U F U' R U2 R' U2 R U' R'",
+        "(R2' U2' F R2 F') U2 (R' U R')"
+      ]
+    }
+  ],
+  "OLL": [
+    {
+      "key": "1",
+      "label": null,
+      "family": "Dot",
+      "algorithms": [
+        "R U2 R2 F R F' U2 R' F R F'"
+      ]
+    },
+    {
+      "key": "2",
+      "label": null,
+      "family": "Dot",
+      "algorithms": [
+        "F R U R' U' F' f R U R' U' f'"
+      ]
+    },
+    {
+      "key": "3",
+      "label": null,
+      "family": "Dot",
+      "algorithms": [
+        "f R U R' U' f' U' F R U R' U' F'"
+      ]
+    },
+    {
+      "key": "4",
+      "label": null,
+      "family": "Dot",
+      "algorithms": [
+        "f R U R' U' f' U F R U R' U' F'"
+      ]
+    },
+    {
+      "key": "17",
+      "label": null,
+      "family": "Dot",
+      "algorithms": [
+        "R U R' U R' F R F' U2 R' F R F'"
+      ]
+    },
+    {
+      "key": "18",
+      "label": null,
+      "family": "Dot",
+      "algorithms": [
+        "r U R' U R U2 r2 U' R U' R' U2 r"
+      ]
+    },
+    {
+      "key": "19",
+      "label": null,
+      "family": "Dot",
+      "algorithms": [
+        "r' R U R U R' U' M' R' F R F'"
+      ]
+    },
+    {
+      "key": "20",
+      "label": null,
+      "family": "Dot",
+      "algorithms": [
+        "r U R' U' M2 U R U' R' U' M'"
+      ]
+    },
+    {
+      "key": "5",
+      "label": null,
+      "family": "Square",
+      "algorithms": [
+        "r' U2 R U R' U r"
+      ]
+    },
+    {
+      "key": "6",
+      "label": null,
+      "family": "Square",
+      "algorithms": [
+        "r U2 R' U' R U' r'"
+      ]
+    },
+    {
+      "key": "7",
+      "label": null,
+      "family": "Small lightning bolt",
+      "algorithms": [
+        "r U R' U R U2 r'"
+      ]
+    },
+    {
+      "key": "8",
+      "label": null,
+      "family": "Small lightning bolt",
+      "algorithms": [
+        "r' U' R U' R' U2 r"
+      ]
+    },
+    {
+      "key": "11",
+      "label": null,
+      "family": "Small lightning bolt",
+      "algorithms": [
+        "r U R' U R' F R F' R U2 r'"
+      ]
+    },
+    {
+      "key": "12",
+      "label": null,
+      "family": "Small lightning bolt",
+      "algorithms": [
+        "M' R' U' R U' R' U2 R U' R r'",
+        "M' (R' U' R U' R' U2' R) U' M"
+      ]
+    },
+    {
+      "key": "9",
+      "label": null,
+      "family": "Fish",
+      "algorithms": [
+        "R U R' U' R' F R2 U R' U' F'"
+      ]
+    },
+    {
+      "key": "10",
+      "label": null,
+      "family": "Fish",
+      "algorithms": [
+        "R U R' U R' F R F' R U2 R'"
+      ]
+    },
+    {
+      "key": "35",
+      "label": null,
+      "family": "Fish",
+      "algorithms": [
+        "R U2 R2 F R F' R U2 R'"
+      ]
+    },
+    {
+      "key": "37",
+      "label": null,
+      "family": "Fish",
+      "algorithms": [
+        "F R' F' R U R U' R'"
+      ]
+    },
+    {
+      "key": "13",
+      "label": null,
+      "family": "Knight move",
+      "algorithms": [
+        "F U R U' R2 F' R U R U' R'"
+      ]
+    },
+    {
+      "key": "14",
+      "label": null,
+      "family": "Knight move",
+      "algorithms": [
+        "R' F R U R' F' R F U' F'"
+      ]
+    },
+    {
+      "key": "15",
+      "label": null,
+      "family": "Knight move",
+      "algorithms": [
+        "r' U' r R' U' R U r' U r"
+      ]
+    },
+    {
+      "key": "16",
+      "label": null,
+      "family": "Knight move",
+      "algorithms": [
+        "r U r' R U R' U' r U' r'"
+      ]
+    },
+    {
+      "key": "21",
+      "label": "H",
+      "family": "Yellow cross",
+      "algorithms": [
+        "R U2 R' U' R U R' U' R U' R'"
+      ]
+    },
+    {
+      "key": "22",
+      "label": "Pi",
+      "family": "Yellow cross",
+      "algorithms": [
+        "R U2 R2 U' R2 U' R2 U2 R"
+      ]
+    },
+    {
+      "key": "23",
+      "label": "Headlights",
+      "family": "Yellow cross",
+      "algorithms": [
+        "R2 D' R U2 R' D R U2 R"
+      ]
+    },
+    {
+      "key": "24",
+      "label": "Chameleon",
+      "family": "Yellow cross",
+      "algorithms": [
+        "r U R' U' r' F R F'"
+      ]
+    },
+    {
+      "key": "25",
+      "label": "Bowtie",
+      "family": "Yellow cross",
+      "algorithms": [
+        "F' r U R' U' r' F R"
+      ]
+    },
+    {
+      "key": "26",
+      "label": "Antisune",
+      "family": "Yellow cross",
+      "algorithms": [
+        "R U2 R' U' R U' R'"
+      ]
+    },
+    {
+      "key": "27",
+      "label": "Sune",
+      "family": "Yellow cross",
+      "algorithms": [
+        "R U R' U R U2 R'"
+      ]
+    },
+    {
+      "key": "28",
+      "label": null,
+      "family": "Corners oriented",
+      "algorithms": [
+        "r U R' U' M U R U' R'"
+      ]
+    },
+    {
+      "key": "57",
+      "label": null,
+      "family": "Corners oriented",
+      "algorithms": [
+        "R U R' U' M' U R U' r'"
+      ]
+    },
+    {
+      "key": "29",
+      "label": null,
+      "family": "Awkward",
+      "algorithms": [
+        "R U R' U' R U' R' F' U' F R U R'"
+      ]
+    },
+    {
+      "key": "30",
+      "label": null,
+      "family": "Awkward",
+      "algorithms": [
+        "F R' F R2 U' R' U' R U R' F2",
+        "F (U R U2 R' U') (R U2 R' U') F'"
+      ]
+    },
+    {
+      "key": "41",
+      "label": null,
+      "family": "Awkward",
+      "algorithms": [
+        "R U R' U R U2 R' F R U R' U' F'"
+      ]
+    },
+    {
+      "key": "42",
+      "label": null,
+      "family": "Awkward",
+      "algorithms": [
+        "R' U' R U' R' U2 R F R U R' U' F'"
+      ]
+    },
+    {
+      "key": "31",
+      "label": null,
+      "family": "P shape",
+      "algorithms": [
+        "R' U' F U R U' R' F' R"
+      ]
+    },
+    {
+      "key": "32",
+      "label": null,
+      "family": "P shape",
+      "algorithms": [
+        "L U F' U' L' U L F L'"
+      ]
+    },
+    {
+      "key": "43",
+      "label": null,
+      "family": "P shape",
+      "algorithms": [
+        "f' L' U' L U f"
+      ]
+    },
+    {
+      "key": "44",
+      "label": null,
+      "family": "P shape",
+      "algorithms": [
+        "f R U R' U' f'"
+      ]
+    },
+    {
+      "key": "33",
+      "label": null,
+      "family": "T shape",
+      "algorithms": [
+        "R U R' U' R' F R F'"
+      ]
+    },
+    {
+      "key": "45",
+      "label": null,
+      "family": "T shape",
+      "algorithms": [
+        "F R U R' U' F'"
+      ]
+    },
+    {
+      "key": "34",
+      "label": null,
+      "family": "C shape",
+      "algorithms": [
+        "R U R2 U' R' F R U R U' F'"
+      ]
+    },
+    {
+      "key": "46",
+      "label": null,
+      "family": "C shape",
+      "algorithms": [
+        "R' U' R' F R F' U R"
+      ]
+    },
+    {
+      "key": "36",
+      "label": null,
+      "family": "W shape",
+      "algorithms": [
+        "L' U' L U' L' U L U L F' L' F"
+      ]
+    },
+    {
+      "key": "38",
+      "label": null,
+      "family": "W shape",
+      "algorithms": [
+        "R U R' U R U' R' U' R' F R F'"
+      ]
+    },
+    {
+      "key": "39",
+      "label": null,
+      "family": "Big lightning bolt",
+      "algorithms": [
+        "L F' L' U' L U F U' L'"
+      ]
+    },
+    {
+      "key": "40",
+      "label": null,
+      "family": "Big lightning bolt",
+      "algorithms": [
+        "R' F R U R' U' F' U R"
+      ]
+    },
+    {
+      "key": "47",
+      "label": null,
+      "family": "Small L",
+      "algorithms": [
+        "F' L' U' L U L' U' L U F",
+        "R' U' (R' F R F') (R' F R F') U R"
+      ]
+    },
+    {
+      "key": "48",
+      "label": null,
+      "family": "Small L",
+      "algorithms": [
+        "F R U R' U' R U R' U' F'"
+      ]
+    },
+    {
+      "key": "49",
+      "label": null,
+      "family": "Small L",
+      "algorithms": [
+        "r U' r2 U r2 U r2 U' r"
+      ]
+    },
+    {
+      "key": "50",
+      "label": null,
+      "family": "Small L",
+      "algorithms": [
+        "r' U r2 U' r2 U' r2 U r'"
+      ]
+    },
+    {
+      "key": "53",
+      "label": null,
+      "family": "Small L",
+      "algorithms": [
+        "r' U' R U' R' U R U' R' U2 r"
+      ]
+    },
+    {
+      "key": "54",
+      "label": null,
+      "family": "Small L",
+      "algorithms": [
+        "r U R' U R U' R' U R U2 r'"
+      ]
+    },
+    {
+      "key": "51",
+      "label": null,
+      "family": "Line",
+      "algorithms": [
+        "F U R U' R' U R U' R' F'"
+      ]
+    },
+    {
+      "key": "52",
+      "label": null,
+      "family": "Line",
+      "algorithms": [
+        "R U R' U R U' B U' B' R'"
+      ]
+    },
+    {
+      "key": "55",
+      "label": null,
+      "family": "Line",
+      "algorithms": [
+        "R' F R U R U' R2 F' R2 U' R' U R U R'"
+      ]
+    },
+    {
+      "key": "56",
+      "label": null,
+      "family": "Line",
+      "algorithms": [
+        "r' U' r U' R' U R U' R' U R r' U r",
+        "(r U r') (U R U' R') (U R U' R') (r U' r')"
+      ]
+    }
+  ],
+  "PLL": [
+    {
+      "key": "Ua",
+      "label": null,
+      "family": "Edges only",
+      "algorithms": [
+        "R U' R U R U R U' R' U' R2",
+        "M2 U (M U2 M') U M2"
+      ]
+    },
+    {
+      "key": "Ub",
+      "label": null,
+      "family": "Edges only",
+      "algorithms": [
+        "R2 U R U R' U' R' U' R' U R'",
+        "M2 U' (M U2' M') U' M2"
+      ]
+    },
+    {
+      "key": "H",
+      "label": null,
+      "family": "Edges only",
+      "algorithms": [
+        "M2 U M2 U2 M2 U M2"
+      ]
+    },
+    {
+      "key": "Z",
+      "label": null,
+      "family": "Edges only",
+      "algorithms": [
+        "M2 U M2 U M' U2 M2 U2 M'",
+        "(M' U') M2 U' M2 U' (M' U2 M2)"
+      ]
+    },
+    {
+      "key": "Aa",
+      "label": null,
+      "family": "Corners only",
+      "algorithms": [
+        "R' F R' B2 R F' R' B2 R2",
+        "x (R' U R') D2 (R U' R') D2 R2 x'"
+      ]
+    },
+    {
+      "key": "Ab",
+      "label": null,
+      "family": "Corners only",
+      "algorithms": [
+        "R2 B2 R F R' B2 R F' R",
+        "x R2' D2 (R U R') D2 (R U' R) x'"
+      ]
+    },
+    {
+      "key": "E",
+      "label": null,
+      "family": "Corners only",
+      "algorithms": [
+        "R B' R' F R B R' F' R B R' F R B' R' F'",
+        "x' (R U' R' D) (R U R' D') (R U R' D) (R U' R' D') x"
+      ]
+    },
+    {
+      "key": "T",
+      "label": null,
+      "family": "Adjacent corner swap",
+      "algorithms": [
+        "R U R' U' R' F R2 U' R' U' R U R' F'"
+      ]
+    },
+    {
+      "key": "F",
+      "label": null,
+      "family": "Adjacent corner swap",
+      "algorithms": [
+        "R' U' F' R U R' U' R' F R2 U' R' U' R U R' U R"
+      ]
+    },
+    {
+      "key": "Ja",
+      "label": null,
+      "family": "Adjacent corner swap",
+      "algorithms": [
+        "L' U' L F L' U' L U L F' L2 U L"
+      ]
+    },
+    {
+      "key": "Jb",
+      "label": null,
+      "family": "Adjacent corner swap",
+      "algorithms": [
+        "R U R' F' R U R' U' R' F R2 U' R'"
+      ]
+    },
+    {
+      "key": "Ra",
+      "label": null,
+      "family": "Adjacent corner swap",
+      "algorithms": [
+        "R U' R' U' R U R D R' U' R D' R' U2 R'",
+        "R U R' F' R U2' R' U2' R' F R U R U2' R'"
+      ]
+    },
+    {
+      "key": "Rb",
+      "label": null,
+      "family": "Adjacent corner swap",
+      "algorithms": [
+        "R2 F R U R U' R' F' R U2 R' U2 R"
+      ]
+    },
+    {
+      "key": "Y",
+      "label": null,
+      "family": "Diagonal corner swap",
+      "algorithms": [
+        "F R U' R' U' R U R' F' R U R' U' R' F R F'"
+      ]
+    },
+    {
+      "key": "V",
+      "label": null,
+      "family": "Diagonal corner swap",
+      "algorithms": [
+        "R' U R' U' R D' R' D R' U D' R2 U' R2 D R2",
+        "R' U R U' R' f' U' R U2 R' U' R U' R' f R"
+      ]
+    },
+    {
+      "key": "Na",
+      "label": null,
+      "family": "Diagonal corner swap",
+      "algorithms": [
+        "R U R' U R U R' F' R U R' U' R' F R2 U' R' U2 R U' R'",
+        "F' (R U R' U') R' F R2 (F U' R' U' R U F' R')"
+      ]
+    },
+    {
+      "key": "Nb",
+      "label": null,
+      "family": "Diagonal corner swap",
+      "algorithms": [
+        "R' U R U' R' F' U' F R U R' F R' F' R U' R"
+      ]
+    },
+    {
+      "key": "Ga",
+      "label": null,
+      "family": "G perms",
+      "algorithms": [
+        "R2 U R' U R' U' R U' R2 U' D R' U R D'",
+        "R2 U (R' U R' U' R U') R2 D (U' R' U R) D'"
+      ]
+    },
+    {
+      "key": "Gb",
+      "label": null,
+      "family": "G perms",
+      "algorithms": [
+        "R' U' R U D' R2 U R' U R U' R U' R2 D"
+      ]
+    },
+    {
+      "key": "Gc",
+      "label": null,
+      "family": "G perms",
+      "algorithms": [
+        "R2 U' R U' R U R' U R2 U D' R U' R' D",
+        "R2' U' (R U' R U R' U) R2' (D' U) (R U' R') D"
+      ]
+    },
+    {
+      "key": "Gd",
+      "label": null,
+      "family": "G perms",
+      "algorithms": [
+        "R U R' U' D R2 U' R U' R' U R' U R2 D'"
+      ]
+    }
+  ]
+}

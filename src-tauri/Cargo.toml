@@ -1,0 +1,14 @@
+[package]
+name = "cuber"
+version = "0.1.0"
+description = "Offline twisty puzzle algorithm trainer"
+edition = "2021"
+rust-version = "1.94"
+
+[build-dependencies]
+tauri-build = { version = "~2.8.0", features = [] }
+
+[dependencies]
+tauri = { version = "~2.13.0", features = [] }
+tauri-plugin-sql = { version = "~2.7.0", features = ["sqlite"] }
+
