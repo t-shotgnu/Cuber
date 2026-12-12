@@ -94,19 +94,19 @@ BEGIN
     INSERT INTO algorithm_cases
       (id,group_id,name,description,notes,status,setup,tags,favorite,preferred_variant_id,created_at,updated_at)
     VALUES (
-        NEW.data->>'$.id', NEW.data->>'$.groupId', NEW.data->>'$.name',
-        NEW.data->>'$.description', NEW.data->>'$.notes', NEW.data->>'$.status',
-        NEW.data->>'$.setup', NEW.data->'$.tags', NEW.data->>'$.favorite',
-        NEW.data->>'$.preferredVariantId', NEW.data->>'$.createdAt', NEW.data->>'$.updatedAt'
+        json_extract(NEW.data,'$.id'), json_extract(NEW.data,'$.groupId'), json_extract(NEW.data,'$.name'),
+        json_extract(NEW.data,'$.description'), json_extract(NEW.data,'$.notes'), json_extract(NEW.data,'$.status'),
+        json_extract(NEW.data,'$.setup'), json_extract(NEW.data,'$.tags'), json_extract(NEW.data,'$.favorite'),
+        json_extract(NEW.data,'$.preferredVariantId'), json_extract(NEW.data,'$.createdAt'), json_extract(NEW.data,'$.updatedAt')
     )
     ON CONFLICT(id) DO UPDATE SET group_id=excluded.group_id, name=excluded.name,
         description=excluded.description, notes=excluded.notes, status=excluded.status,
         setup=excluded.setup, tags=excluded.tags, favorite=excluded.favorite,
         preferred_variant_id=excluded.preferred_variant_id, updated_at=excluded.updated_at;
 
-    DELETE FROM algorithm_variants WHERE case_id = NEW.data->>'$.id';
+    DELETE FROM algorithm_variants WHERE case_id = json_extract(NEW.data,'$.id');
     INSERT INTO algorithm_variants (id,case_id,notation,position)
-    SELECT value->>'$.id', NEW.data->>'$.id', value->>'$.notation', key
+    SELECT json_extract(value,'$.id'), json_extract(NEW.data,'$.id'), json_extract(value,'$.notation'), key
     FROM json_each(NEW.data,'$.variants');
 END;
 
@@ -114,27 +114,27 @@ CREATE VIEW collection_import AS SELECT NULL AS data WHERE 0;
 CREATE TRIGGER import_collection INSTEAD OF INSERT ON collection_import
 BEGIN
     INSERT INTO puzzles (id,name,puzzle_type)
-    SELECT value->>'$.id', value->>'$.name', value->>'$.puzzleType'
+    SELECT json_extract(value,'$.id'), json_extract(value,'$.name'), json_extract(value,'$.puzzleType')
     FROM json_each(NEW.data,'$.puzzles');
 
     INSERT INTO methods (id,puzzle_id,name)
-    SELECT value->>'$.id', value->>'$.puzzleId', value->>'$.name'
+    SELECT json_extract(value,'$.id'), json_extract(value,'$.puzzleId'), json_extract(value,'$.name')
     FROM json_each(NEW.data,'$.methods');
 
     INSERT INTO algorithm_groups (id,method_id,parent_id,name,position)
-    SELECT value->>'$.id', value->>'$.methodId', value->>'$.parentId',
-        value->>'$.name', value->>'$.position'
+    SELECT json_extract(value,'$.id'), json_extract(value,'$.methodId'), json_extract(value,'$.parentId'),
+        json_extract(value,'$.name'), json_extract(value,'$.position')
     FROM json_each(NEW.data,'$.groups');
 
     INSERT INTO algorithm_cases
       (id,group_id,name,description,notes,status,setup,tags,favorite,preferred_variant_id,created_at,updated_at)
-    SELECT value->>'$.id',value->>'$.groupId',value->>'$.name',
-        value->>'$.description',value->>'$.notes',value->>'$.status',value->>'$.setup',
-        value->'$.tags',value->>'$.favorite',value->>'$.preferredVariantId',
-        value->>'$.createdAt',value->>'$.updatedAt'
+    SELECT json_extract(value,'$.id'),json_extract(value,'$.groupId'),json_extract(value,'$.name'),
+        json_extract(value,'$.description'),json_extract(value,'$.notes'),json_extract(value,'$.status'),json_extract(value,'$.setup'),
+        json_extract(value,'$.tags'),json_extract(value,'$.favorite'),json_extract(value,'$.preferredVariantId'),
+        json_extract(value,'$.createdAt'),json_extract(value,'$.updatedAt')
     FROM json_each(NEW.data,'$.cases');
 
     INSERT INTO algorithm_variants (id,case_id,notation,position)
-    SELECT v.value->>'$.id', c.value->>'$.id', v.value->>'$.notation', v.key
+    SELECT json_extract(v.value,'$.id'), json_extract(c.value,'$.id'), json_extract(v.value,'$.notation'), v.key
     FROM json_each(NEW.data,'$.cases') c, json_each(c.value,'$.variants') v;
 END;

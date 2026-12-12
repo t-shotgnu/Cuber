@@ -33,8 +33,8 @@ export async function loadCollection(): Promise<Collection> {
         'notes', c.notes, 'status', c.status, 'setup', c.setup, 'tags', json(c.tags),
         'favorite', json(CASE c.favorite WHEN 1 THEN 'true' ELSE 'false' END),
         'preferredVariantId', c.preferred_variant_id, 'createdAt', c.created_at, 'updatedAt', c.updated_at,
-        'variants', json((SELECT json_group_array(json_object('id', v.id, 'notation', v.notation) ORDER BY v.position)
-          FROM algorithm_variants v WHERE v.case_id = c.id))
+        'variants', json((SELECT json_group_array(json_object('id', v.id, 'notation', v.notation))
+          FROM (SELECT id, notation FROM algorithm_variants WHERE case_id = c.id ORDER BY position) v))
       )) FROM algorithm_cases c))
     ) AS collection
   `);
