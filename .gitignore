@@ -4,3 +4,7 @@ src-tauri/target/
 src-tauri/gen/
 *.local
 __pycache__/
+*.log
+/cuber-source.zip
+Thumbs.db
+.DS_Store
